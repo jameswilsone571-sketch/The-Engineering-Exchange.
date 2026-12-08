@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-charcoal: #17191b;
+    --brand-black: #101214;
+    --brand-gunmetal: #34383c;
+    --brand-steel: #aeb3b7;
+    --brand-silver: #d1d4d6;
+    --brand-red: #7b2529;
+    --brand-burgundy: #541b20;
+    --brand-red-hover: #912c31;
+    --brand-light: #f3f4f4;
+    --brand-card-bg: #ffffff;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #101214;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+/* Industrial metallic accents */
+.bg-industrial-black {
+  background-color: #101214;
+}
+
+.bg-forged-charcoal {
+  background-color: #17191b;
+}
+
+.bg-gunmetal {
+  background-color: #34383c;
+}
+
+.bg-industrial-red {
+  background-color: #7b2529;
+}
+
+.hover\:bg-industrial-red-hover:hover {
+  background-color: #922c31;
+}
+
+.text-industrial-red {
+  color: #7b2529;
+}
+
+.border-industrial-red {
+  border-color: #7b2529;
+}
+
+.border-metallic-silver {
+  border-color: #d1d4d6;
+}
+
+.border-brushed-steel {
+  border-color: #aeb3b7;
+}
+
+/* Precision technical grid */
+.tech-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(209, 212, 214, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(209, 212, 214, 0.08) 1px, transparent 1px);
+}
+
+.tech-grid-light {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(52, 56, 60, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 56, 60, 0.05) 1px, transparent 1px);
+}
+
+/* Subtle brushed steel texture */
+.brushed-steel-surface {
+  background: linear-gradient(135deg, #17191b 0%, #22262a 50%, #17191b 100%);
+  border: 1px solid rgba(174, 179, 183, 0.2);
+}
+
+/* Metallic badge rim effect */
+.metal-badge-rim {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 4px 12px rgba(0, 0, 0, 0.4);
+}
